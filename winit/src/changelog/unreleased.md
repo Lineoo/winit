@@ -39,3 +39,8 @@ The migration guide could reference other migration examples in the current
 changelog entry.
 
 ## Unreleased
+
+### Added
+
+- On Android, add `TabletTool` support for stylus and eraser input, including
+  tilt, orientation and pressure data.
